@@ -35,7 +35,7 @@ My research focuses on natural language processing and machine learning.
 
 {% include publication-list.md %}
 
-For more publications, see my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
+You can also find my publication list on [Google Scholar](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
 
 ## Awards
 
