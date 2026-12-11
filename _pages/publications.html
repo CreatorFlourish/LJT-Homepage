@@ -5,6 +5,9 @@ permalink: /publications/
 author_profile: true
 ---
 
+{% capture publication_content %}
 {% include publication-list.md %}
+{% endcapture %}
+{{ publication_content | markdownify }}
 
 You can also find my articles on [Google Scholar](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
